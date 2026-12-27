@@ -1,0 +1,28 @@
+# Environment & secret files (never commit real secrets)
+.env
+.env.*
+!.env.example
+!**/.env.example
+backend/.auth_secret
+
+# Python environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# Node.js dependencies & build outputs
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Uploaded user project archives
+uploads/
+
+# Logs & OS artifacts
+*.log
+.DS_Store
+Thumbs.db
